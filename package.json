@@ -1,0 +1,19 @@
+{
+  "name": "pikadrop-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PikaDrop Telegram Mini App frontend with a dependency-free demo backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "vendor": "node tools/fetch-vendor.mjs",
+    "test:api": "node tests/api.test.mjs",
+    "test:ui": "node tests/ui.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  }
+}
